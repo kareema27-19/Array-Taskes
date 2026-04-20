@@ -1,0 +1,14 @@
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\bin\Debug\net8.0\project07-solution07.exe
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\bin\Debug\net8.0\project07-solution07.deps.json
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\bin\Debug\net8.0\project07-solution07.runtimeconfig.json
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\bin\Debug\net8.0\project07-solution07.dll
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\bin\Debug\net8.0\project07-solution07.pdb
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\obj\Debug\net8.0\project07-solution07.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\obj\Debug\net8.0\project07-solution07.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\obj\Debug\net8.0\project07-solution07.AssemblyInfo.cs
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\obj\Debug\net8.0\project07-solution07.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\obj\Debug\net8.0\project07-solution07.dll
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\obj\Debug\net8.0\refint\project07-solution07.dll
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\obj\Debug\net8.0\project07-solution07.pdb
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\obj\Debug\net8.0\project07-solution07.genruntimeconfig.cache
+C:\Users\User\Downloads\suwaiq-solutions\solution07\project07-solution07\obj\Debug\net8.0\ref\project07-solution07.dll
